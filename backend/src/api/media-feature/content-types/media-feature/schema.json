@@ -1,0 +1,83 @@
+{
+  "kind": "collectionType",
+  "collectionName": "media_features",
+  "info": {
+    "singularName": "media-feature",
+    "pluralName": "media-features",
+    "displayName": "Media Feature",
+    "description": "Editorial press coverage, SOH Magazine articles and awards"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 5,
+      "maxLength": 120
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "mediaType": {
+      "type": "enumeration",
+      "enum": [
+        "Magazine Feature",
+        "National Award",
+        "Video Showcase",
+        "Press Release"
+      ],
+      "default": "Magazine Feature"
+    },
+    "publication": {
+      "type": "string",
+      "required": true,
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "publishDate": {
+      "type": "string",
+      "maxLength": 30
+    },
+    "summary": {
+      "type": "text",
+      "required": true,
+      "minLength": 20,
+      "maxLength": 400
+    },
+    "highlightQuote": {
+      "type": "text",
+      "maxLength": 300
+    },
+    "articleUrl": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "videoEmbedUrl": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "imagePath": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "coverImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "isFeatured": {
+      "type": "boolean",
+      "default": false
+    },
+    "order": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

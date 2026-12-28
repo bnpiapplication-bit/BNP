@@ -1,0 +1,9 @@
+# Standard Robots.txt for BNP Interiors
+User-agent: *
+Allow: /
+Disallow: /backend/
+Disallow: /scratch/
+Disallow: /config/
+
+# Sitemap Location
+Sitemap: https://www.bnpinteriors.com/sitemap.xml

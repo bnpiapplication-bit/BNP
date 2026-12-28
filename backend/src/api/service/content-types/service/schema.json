@@ -1,0 +1,66 @@
+{
+  "kind": "collectionType",
+  "collectionName": "services",
+  "info": {
+    "singularName": "service",
+    "pluralName": "services",
+    "displayName": "Service",
+    "description": "BNP Turnkey Architectural & Interior Contracting Services"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 5,
+      "maxLength": 80
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "tagline": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 140
+    },
+    "shortDescription": {
+      "type": "text",
+      "required": true,
+      "minLength": 20,
+      "maxLength": 350
+    },
+    "fullDescription": {
+      "type": "richtext"
+    },
+    "keyDeliverables": {
+      "type": "json"
+    },
+    "iconName": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "imagePath": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "order": {
+      "type": "integer",
+      "default": 1
+    },
+    "isFeatured": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

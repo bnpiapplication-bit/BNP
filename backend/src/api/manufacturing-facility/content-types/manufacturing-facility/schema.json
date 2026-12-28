@@ -1,0 +1,69 @@
+{
+  "kind": "singleType",
+  "collectionName": "manufacturing_facilities",
+  "info": {
+    "singularName": "manufacturing-facility",
+    "pluralName": "manufacturing-facilities",
+    "displayName": "Manufacturing Facility",
+    "description": "Navi Mumbai plant and Rajasthan Craft Village infrastructure"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "facilityTitle": {
+      "type": "string",
+      "required": true,
+      "default": "Navi Mumbai High-Precision Manufacturing Facility",
+      "minLength": 5,
+      "maxLength": 90
+    },
+    "tagline": {
+      "type": "string",
+      "default": "German Automation Meets Master Architectural Joinery",
+      "minLength": 5,
+      "maxLength": 100
+    },
+    "coveredArea": {
+      "type": "string",
+      "required": true,
+      "default": "50,000+ Sq. Ft. Controlled Floor",
+      "minLength": 5,
+      "maxLength": 50
+    },
+    "craftVillageCampus": {
+      "type": "string",
+      "default": "27-Acre Artisan Craft Village Campus (Rajasthan)",
+      "minLength": 5,
+      "maxLength": 80
+    },
+    "workforceCapacity": {
+      "type": "string",
+      "default": "350+ Resident Craftsmen & Machine Operators",
+      "minLength": 5,
+      "maxLength": 70
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "minLength": 30,
+      "maxLength": 600
+    },
+    "keyMachinery": {
+      "type": "json"
+    },
+    "qualityStandards": {
+      "type": "json"
+    },
+    "imagePaths": {
+      "type": "json"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

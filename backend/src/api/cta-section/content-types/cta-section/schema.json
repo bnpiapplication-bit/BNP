@@ -1,0 +1,64 @@
+{
+  "kind": "singleType",
+  "collectionName": "cta_sections",
+  "info": {
+    "singularName": "cta-section",
+    "pluralName": "cta-sections",
+    "displayName": "CTA Section",
+    "description": "Global bottom call-to-action banner"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "kicker": {
+      "type": "string",
+      "default": "COLLABORATE WITH BNP INTERIORS",
+      "minLength": 5,
+      "maxLength": 60
+    },
+    "headline": {
+      "type": "string",
+      "required": true,
+      "default": "Ready to Bring Your Architectural Vision to Life?",
+      "minLength": 10,
+      "maxLength": 100
+    },
+    "subheadline": {
+      "type": "text",
+      "required": true,
+      "default": "Partner with India's premier luxury civil and interior contracting specialists for seamless turnkey delivery, unparalleled craftsmanship, and precision execution.",
+      "minLength": 20,
+      "maxLength": 300
+    },
+    "primaryButtonText": {
+      "type": "string",
+      "default": "Initiate Tender / Contact Us",
+      "minLength": 2,
+      "maxLength": 40
+    },
+    "primaryButtonLink": {
+      "type": "string",
+      "default": "contact.html",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "secondaryButtonText": {
+      "type": "string",
+      "default": "Explore Portfolio",
+      "minLength": 2,
+      "maxLength": 40
+    },
+    "secondaryButtonLink": {
+      "type": "string",
+      "default": "projects.html",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "bgImagePath": {
+      "type": "string",
+      "maxLength": 255
+    }
+  }
+}

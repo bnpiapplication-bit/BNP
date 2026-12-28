@@ -1,0 +1,96 @@
+{
+  "kind": "singleType",
+  "collectionName": "metrics_counters",
+  "info": {
+    "singularName": "metrics-counter",
+    "pluralName": "metrics-counters",
+    "displayName": "Metrics Counter",
+    "description": "Quantified enterprise achievements and scale counters"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "yearsExperience": {
+      "type": "string",
+      "required": true,
+      "default": "20+",
+      "minLength": 1,
+      "maxLength": 15
+    },
+    "yearsLabel": {
+      "type": "string",
+      "required": true,
+      "default": "Years of Industry Leadership",
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "projectsCompleted": {
+      "type": "string",
+      "required": true,
+      "default": "700+",
+      "minLength": 1,
+      "maxLength": 15
+    },
+    "projectsLabel": {
+      "type": "string",
+      "required": true,
+      "default": "Projects Completed Nationwide",
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "areaDelivered": {
+      "type": "string",
+      "required": true,
+      "default": "2.5M+",
+      "minLength": 1,
+      "maxLength": 15
+    },
+    "areaLabel": {
+      "type": "string",
+      "required": true,
+      "default": "Sq. Ft. Luxury Spaces Handed Over",
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "craftsmenWorkforce": {
+      "type": "string",
+      "required": true,
+      "default": "1,200+",
+      "minLength": 1,
+      "maxLength": 15
+    },
+    "craftsmenLabel": {
+      "type": "string",
+      "required": true,
+      "default": "Master Artisans & Specialized Engineers",
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "clientRetentionRate": {
+      "type": "string",
+      "default": "98%",
+      "minLength": 1,
+      "maxLength": 15
+    },
+    "clientRetentionLabel": {
+      "type": "string",
+      "default": "Client Retention & Repeat Business",
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "panIndiaPresence": {
+      "type": "string",
+      "default": "18+",
+      "minLength": 1,
+      "maxLength": 15
+    },
+    "panIndiaLabel": {
+      "type": "string",
+      "default": "States with Active Project Footprint",
+      "minLength": 3,
+      "maxLength": 60
+    }
+  }
+}

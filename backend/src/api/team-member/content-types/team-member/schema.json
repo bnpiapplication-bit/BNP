@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "team_members",
+  "info": {
+    "singularName": "team-member",
+    "pluralName": "team-members",
+    "displayName": "Team Member",
+    "description": "Executive leadership and key operational minds behind BNP"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fullName": {
+      "type": "string",
+      "required": true,
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "fullName",
+      "required": true
+    },
+    "designation": {
+      "type": "string",
+      "required": true,
+      "minLength": 3,
+      "maxLength": 80
+    },
+    "roleBio": {
+      "type": "text",
+      "minLength": 20,
+      "maxLength": 400
+    },
+    "imagePath": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "linkedinUrl": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "order": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

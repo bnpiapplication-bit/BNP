@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "clientele_partners",
+  "info": {
+    "singularName": "clientele-partner",
+    "pluralName": "clientele-partners",
+    "displayName": "Clientele Partner",
+    "description": "Prestigious client logos, marquee partners and brands"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "clientName": {
+      "type": "string",
+      "required": true,
+      "minLength": 2,
+      "maxLength": 60
+    },
+    "sector": {
+      "type": "enumeration",
+      "enum": [
+        "Luxury Hospitality",
+        "BFSI & Banking",
+        "Corporate Conglomerate",
+        "Retail & Lifestyle",
+        "Real Estate"
+      ],
+      "default": "Luxury Hospitality"
+    },
+    "logoPath": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "featuredOrder": {
+      "type": "integer",
+      "default": 1
+    },
+    "isMarquee": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

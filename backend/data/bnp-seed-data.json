@@ -1,0 +1,1804 @@
+{
+  "siteSetting": {
+    "companyName": "BNP Interiors",
+    "tagline": "Luxury Civil & Interior Contracting",
+    "metaTitle": "BNP Interiors | India's Leading Civil & Interior General Contractor",
+    "metaDescription": "BNP Interiors is India's premier turnkey civil and luxury interior general contracting firm, with over 700+ landmark projects across hospitality, banking, corporate, and heritage sectors.",
+    "headOfficeAddress": "BNP House, Opp. Cine Planet, Sion-Trombay Road, Chembur, Mumbai - 400 071, Maharashtra, India",
+    "plantAddress": "Plot No. C-112, TTC Industrial Area, Pawane, Navi Mumbai - 400 705, Maharashtra, India",
+    "craftVillageAddress": "Craft Village Campus, National Highway 11, Bikaner, Rajasthan, India",
+    "primaryPhone": "+91 22 2521 1100",
+    "secondaryPhone": "+91 22 2521 1101",
+    "primaryEmail": "info@bnpinteriors.com",
+    "tendersEmail": "tenders@bnpinteriors.com",
+    "careersEmail": "careers@bnpinteriors.com",
+    "workingHours": "Mon - Sat: 9:30 AM - 6:30 PM",
+    "socialInstagram": "https://instagram.com/bnpinteriors",
+    "socialLinkedIn": "https://linkedin.com/company/bnp-interiors",
+    "socialFacebook": "https://facebook.com/bnpinteriors",
+    "socialYouTube": "https://youtube.com/@bnpinteriors",
+    "copyrightText": "© 2026 BNP Interiors Pvt. Ltd. All Rights Reserved."
+  },
+  "heroSlides": [
+    {
+      "kicker": "SHAPING ICONIC DESTINATIONS",
+      "headline": "Uncompromising Craftsmanship in Luxury Civil & Interior Contracting",
+      "subheadline": "Partner of choice for India's finest luxury hotels, corporate headquarters, and bespoke architectural spaces.",
+      "primaryButtonText": "Explore Portfolio",
+      "primaryButtonLink": "projects.html",
+      "secondaryButtonText": "Our Capabilities",
+      "secondaryButtonLink": "services.html",
+      "imagePath": "assets/images/portfolio/project_20.jpg",
+      "order": 1,
+      "isActive": true
+    },
+    {
+      "kicker": "700+ LANDMARK PROJECTS DELIVERED",
+      "headline": "Precision Engineering Driven by In-House German Manufacturing",
+      "subheadline": "Over 50,000 sq. ft. high-precision facility in Navi Mumbai combined with a 27-acre Craft Village for bespoke architectural joinery.",
+      "primaryButtonText": "View Factory Specs",
+      "primaryButtonLink": "services.html#manufacturing",
+      "secondaryButtonText": "Meet Founder",
+      "secondaryButtonLink": "founder.html",
+      "imagePath": "assets/images/portfolio/project_22.jpg",
+      "order": 2,
+      "isActive": true
+    },
+    {
+      "kicker": "HERITAGE OF TRUST SINCE 2006",
+      "headline": "Turnkey General Contracting with End-to-End ERP Precision",
+      "subheadline": "From 3D BIM coordination to site civil handover, we build luxury spaces that endure across generations.",
+      "primaryButtonText": "Initiate Tender",
+      "primaryButtonLink": "contact.html",
+      "secondaryButtonText": "About BNP",
+      "secondaryButtonLink": "about.html",
+      "imagePath": "assets/images/portfolio/project_26.jpg",
+      "order": 3,
+      "isActive": true
+    }
+  ],
+  "services": [
+    {
+      "title": "Hospitality Interiors",
+      "slug": "hospitality-interiors",
+      "tagline": "5-Star Luxury Hotels, Resorts, Spas & Fine Dining",
+      "shortDescription": "Complete turnkey delivery for luxury hotels, resorts and fine dining spaces - guest rooms, public lobbies, grand ballrooms, and specialty restaurants.",
+      "fullDescription": "<p>BNP Interiors is the trusted partner for premier global hospitality brands including Taj, Oberoi, Marriott, Hyatt, Radisson, Accor and IHG.</p>",
+      "keyDeliverables": [
+        "Presidential & Deluxe Suites",
+        "All-Day Dining & Specialty Restaurants",
+        "Acoustic Ballrooms & Banquet Halls",
+        "Luxury Spas & Wellness Centres"
+      ],
+      "iconName": "hotel",
+      "imagePath": "assets/images/portfolio/project_20.jpg",
+      "order": 1,
+      "isFeatured": true
+    },
+    {
+      "title": "Commercial & Corporate Interiors",
+      "slug": "commercial-corporate-interiors",
+      "tagline": "Head Offices, Large Banking Floors & Tech Workspaces",
+      "shortDescription": "Head offices, high-security banking floors, and large-format workplace fit-outs for leading BFSI, tech, and multinational corporations.",
+      "fullDescription": "<p>Delivering high-performance workplaces for marquee institutions such as HDFC Bank, Citibank, BNP Paribas, Deutsche Bank, PwC, and Motilal Oswal.</p>",
+      "keyDeliverables": [
+        "Executive Boardrooms & Video Conferencing",
+        "Trading Floors & High-Security Banking Halls",
+        "Agile Collaboration Hubs & Cafeterias",
+        "Integrated Acoustic & Access Solutions"
+      ],
+      "iconName": "briefcase",
+      "imagePath": "assets/images/portfolio/district_150_hyderabad/1_1.jpg",
+      "order": 2,
+      "isFeatured": true
+    },
+    {
+      "title": "General Contracting & Civil Works",
+      "slug": "general-contracting-civil-works",
+      "tagline": "Single-Point Accountability for Civil, MEP & Finishes",
+      "shortDescription": "End-to-end turnkey general contracting and site execution managed seamlessly through our proprietary ERP system from tendering to final handover.",
+      "fullDescription": "<p>Comprehensive execution covering civil modifications, structural reinforcements, MEP integration, drywalling, waterproofing, and high-spec architectural finishes.</p>",
+      "keyDeliverables": [
+        "Site Civil & Structural Works",
+        "Integrated MEP Engineering",
+        "Statutory Approvals & Compliance",
+        "Zero-Punchlist Handover Protocol"
+      ],
+      "iconName": "tools",
+      "imagePath": "assets/images/portfolio/project_23.jpg",
+      "order": 3,
+      "isFeatured": true
+    },
+    {
+      "title": "Bespoke Furniture Manufacturing",
+      "slug": "bespoke-furniture-manufacturing",
+      "tagline": "Navi Mumbai Plant with German Homag CNC & Cefla Finishing",
+      "shortDescription": "A 50,000+ sq. ft. factory in Navi Mumbai producing precision factory-finished loose and fixed furniture, architectural panelling, and custom metalwork.",
+      "fullDescription": "<p>Equipped with 5-axis German CNC machining centres, automated Cefla robotic spray lines, and vacuum membrane presses for flawless finishes and rapid site assembly.</p>",
+      "keyDeliverables": [
+        "Architectural Wall Panelling & Boiserie",
+        "Factory-Finished Casegoods & Wardrobes",
+        "Bespoke Metal & Glass Accents",
+        "Dry Mockup Pre-Assembly in Factory"
+      ],
+      "iconName": "hammer",
+      "imagePath": "assets/images/portfolio/courtyard_by_marriot_ranchi_jharkhand/COURTYARD_1_1.jpg",
+      "order": 4,
+      "isFeatured": true
+    },
+    {
+      "title": "High-End Residential Interiors",
+      "slug": "high-end-residential-interiors",
+      "tagline": "Exclusive Private Palaces, Villas & Luxury Penthouses",
+      "shortDescription": "Bespoke residences executed with the same exacting standards, luxury materials, and artisanal joinery found in our five-star palatial hotel projects.",
+      "fullDescription": "<p>Curating deeply personalized luxury living spaces with imported Italian marbles, rare veneer marquetry, bespoke lighting, and automated smart living systems.</p>",
+      "keyDeliverables": [
+        "Master Suites & Private Lounges",
+        "Designer Walk-In Wardrobes",
+        "Custom Home Theatres & Wine Cellars",
+        "Outdoor Landscape & Deck Joinery"
+      ],
+      "iconName": "home",
+      "imagePath": "assets/images/portfolio/project_26.jpg",
+      "order": 5,
+      "isFeatured": true
+    },
+    {
+      "title": "2D/3D Design Coordination & BIM",
+      "slug": "2d-3d-design-coordination-bim",
+      "tagline": "Digital Twin Modelling, Clash Detection & ERP Linking",
+      "shortDescription": "BIM-based digital models, 2D shop drawings, and photorealistic 3D visualisations that eliminate site conflicts and ensure budget certainty.",
+      "fullDescription": "<p>Advanced Building Information Modelling (BIM) coordinates MEP services with architectural joinery to identify and resolve clashes prior to site work.</p>",
+      "keyDeliverables": [
+        "LOD 300/400 Fabrication BIM Models",
+        "Inter-Disciplinary Clash Detection",
+        "ERP Material Quantity Take-offs",
+        "Photorealistic Pre-Construction Renders"
+      ],
+      "iconName": "layers",
+      "imagePath": "assets/images/portfolio/project_21.jpg",
+      "order": 6,
+      "isFeatured": true
+    }
+  ],
+  "metricsCounter": {
+    "yearsExperience": "20+",
+    "yearsLabel": "Years of Industry Leadership",
+    "projectsCompleted": "700+",
+    "projectsLabel": "Projects Completed Nationwide",
+    "areaDelivered": "2.5M+",
+    "areaLabel": "Sq. Ft. Luxury Spaces Handed Over",
+    "craftsmenWorkforce": "1,200+",
+    "craftsmenLabel": "Master Artisans & Specialized Engineers",
+    "clientRetentionRate": "98%",
+    "clientRetentionLabel": "Client Retention & Repeat Business",
+    "panIndiaPresence": "18+",
+    "panIndiaLabel": "States with Active Project Footprint"
+  },
+  "manufacturingFacility": {
+    "facilityTitle": "Navi Mumbai High-Precision Manufacturing Facility",
+    "tagline": "German Automation Meets Master Architectural Joinery",
+    "coveredArea": "50,000+ Sq. Ft. Controlled Floor",
+    "craftVillageCampus": "27-Acre Artisan Craft Village Campus (Rajasthan)",
+    "workforceCapacity": "350+ Resident Craftsmen & Machine Operators",
+    "description": "Our state-of-the-art facility in TTC Industrial Area, Navi Mumbai, houses advanced German and Italian machinery, ensuring factory-controlled precision, rapid turnaround, and zero on-site disruption.",
+    "keyMachinery": [
+      "Homag 5-Axis CNC Routers & Beam Saws (Germany)",
+      "Cefla Automated Robotic Spray Line & UV Drying (Italy)",
+      "SCM Automated Edge Banding with PUR Waterproof Glue (Italy)",
+      "Hydraulic Multi-Daylight Hot Presses for Exotic Veneers"
+    ],
+    "qualityStandards": [
+      "ISO 9001:2015 Quality Management Certified",
+      "E1 / E0 Low Formaldehyde Eco-Friendly Substrates",
+      "In-House ERP Component Barcoding & Traceability",
+      "100% Pre-Delivery Dry Mockup Assembly"
+    ],
+    "imagePaths": [
+      "assets/images/portfolio/project_20.jpg",
+      "assets/images/portfolio/project_22.jpg",
+      "assets/images/portfolio/project_24.jpg"
+    ]
+  },
+  "founderProfile": {
+    "fullName": "Punamchand D. Kularia",
+    "designation": "Founder & Managing Director",
+    "kicker": "THE VISIONARY OF FORM & FINISH",
+    "quote": "Excellence in civil and interior contracting is not merely about meeting specifications; it is about honoring the sanctity of the architect's design and delivering enduring craftsmanship.",
+    "biographyExcerpt": "From a carpenter's son in Bikaner, Rajasthan to the Founder of India's most trusted interior contracting powerhouse - Punam Kularia's story is one of craft, grit, and 700+ landmark projects delivered across India with absolute precision.",
+    "biographyFull": "<p>Founded in 2006 by Mr. Punamchand Kularia, BNP Interiors began its remarkable journey with a landmark ₹9 crore contract from Shoppers Stop. What started with intense dedication has evolved into one of India's premier civil and interior contracting powerhouses.</p><p>With a foundation deeply rooted in traditional Rajasthani craftsmanship, Punam Kularia combined age-old artisanal joinery with European automation and cutting-edge ERP project governance.</p>",
+    "sohCoverTitle": "Cover Story: SOH Magazine Brand Edit Issue",
+    "sohCoverExcerpt": "Chronicles the journey of Punam Kularia and BNP Interiors from humble origins to executing landmark 5-star palatial properties for Taj, Oberoi, and Marriott.",
+    "imagePath": "assets/images/soh/punam-kularia-visionary.jpg"
+  },
+  "teamMembers": [
+    {
+      "fullName": "Punam D. Kularia",
+      "slug": "punam-d-kularia",
+      "designation": "Founder & Managing Director",
+      "roleBio": "Visionary leader who pioneered tech-enabled turnkey contracting and founded BNP Interiors in 2006.",
+      "imagePath": "assets/images/soh/punam-kularia-soh.jpg",
+      "order": 1
+    },
+    {
+      "fullName": "Gouri Kularia",
+      "slug": "gouri-kularia",
+      "designation": "Director",
+      "roleBio": "Spearheading organizational governance, human capital development, and corporate social responsibility.",
+      "imagePath": "assets/images/soh/punam-kularia-visionary.jpg",
+      "order": 2
+    },
+    {
+      "fullName": "Ameet Babrekar",
+      "slug": "ameet-babrekar",
+      "designation": "Chief Executive Officer (CEO)",
+      "roleBio": "Guiding corporate strategy, national business expansion, and high-value project execution frameworks.",
+      "imagePath": "assets/images/team/ameet-babrekar.jpg",
+      "order": 3
+    },
+    {
+      "fullName": "Ajay Masand",
+      "slug": "ajay-masand",
+      "designation": "Chief Operating Officer (COO)",
+      "roleBio": "Directing on-site contracting operations, ERP supply chain logistics, and quality assurance nationwide.",
+      "imagePath": "assets/images/team/ajay-masand.jpg",
+      "order": 4
+    }
+  ],
+  "timelineMilestones": [
+    {
+      "year": "2006",
+      "title": "Inception & Landmark ₹9 Cr Win",
+      "description": "BNP Interiors established by Punamchand Kularia, securing and delivering a ₹9 crore contract for Shoppers Stop.",
+      "highlightMetric": "₹9 Crore Contract",
+      "order": 1
+    },
+    {
+      "year": "2011",
+      "title": "Tier-1 BFSI & Corporate Fit-outs",
+      "description": "Expanded nationwide footprint into tier-1 commercial fit-outs for HDFC Bank, Citibank, and Deutsche Bank.",
+      "highlightMetric": "50+ Banking Floors",
+      "order": 2
+    },
+    {
+      "year": "2016",
+      "title": "Navi Mumbai High-Tech Facility",
+      "description": "Commissioned 50,000 sq. ft. precision manufacturing plant in Navi Mumbai with German Homag CNC machinery.",
+      "highlightMetric": "50,000 Sq. Ft. Plant",
+      "order": 3
+    },
+    {
+      "year": "2020",
+      "title": "Palatial 5-Star General Contracting",
+      "description": "Entrusted with marquee palatial properties including Taj Palace Lucknow, Taj Ganga Kutir, and Taj Amer Jaipur.",
+      "highlightMetric": "Taj & Oberoi Partner",
+      "order": 4
+    },
+    {
+      "year": "2024",
+      "title": "27-Acre Rajasthan Craft Village",
+      "description": "Inaugurated dedicated 27-acre Craft Village campus preserving traditional architectural joinery and carving.",
+      "highlightMetric": "27 Acres Campus",
+      "order": 5
+    },
+    {
+      "year": "2026",
+      "title": "700+ Landmark Deliveries Nationwide",
+      "description": "Celebrating 20+ years of industry leadership with over 700 successful projects delivered across 18+ Indian states.",
+      "highlightMetric": "700+ Projects Done",
+      "order": 6
+    }
+  ],
+  "testimonials": [
+    {
+      "clientName": "Sanjay Sharma",
+      "designation": "Senior Vice President - Projects",
+      "organization": "IHCL (Taj Hotels & Resorts)",
+      "projectName": "Taj Palace, Lucknow",
+      "quote": "BNP Interiors delivered our public areas and presidential suites with exemplary craftsmanship and meticulous attention to detail. Their ability to respect heritage aesthetics while maintaining strict schedules is commendable.",
+      "rating": 5,
+      "clientLogoPath": "assets/images/portfolio/project_20.jpg",
+      "order": 1
+    },
+    {
+      "clientName": "Vikramaditya Roy",
+      "designation": "Executive Director - Real Estate & Infrastructure",
+      "organization": "HDFC Bank Ltd.",
+      "projectName": "HDFC Corporate Headquarters, Mumbai",
+      "quote": "The speed, precision, and ERP transparency demonstrated by BNP Interiors during our large-scale corporate fit-out set a new benchmark for general contracting in the commercial sector.",
+      "rating": 5,
+      "clientLogoPath": "assets/images/portfolio/district_150_hyderabad/1_1.jpg",
+      "order": 2
+    },
+    {
+      "clientName": "Debanjan Sen",
+      "designation": "Vice President - Hospitality Development",
+      "organization": "Ambuja Neotia Group",
+      "projectName": "Taj Ganga Kutir, Raichak",
+      "quote": "From concept coordination to bespoke loose furniture crafted at their Navi Mumbai facility, BNP Interiors executed the resort with seamless turnkey professionalism.",
+      "rating": 5,
+      "clientLogoPath": "assets/images/portfolio/project_22.jpg",
+      "order": 3
+    }
+  ],
+  "clientelePartners": [
+    {
+      "clientName": "Taj Hotels & Resorts (IHCL)",
+      "sector": "Luxury Hospitality",
+      "featuredOrder": 1,
+      "isMarquee": true
+    },
+    {
+      "clientName": "The Oberoi Group",
+      "sector": "Luxury Hospitality",
+      "featuredOrder": 2,
+      "isMarquee": true
+    },
+    {
+      "clientName": "Marriott International",
+      "sector": "Luxury Hospitality",
+      "featuredOrder": 3,
+      "isMarquee": true
+    },
+    {
+      "clientName": "Hyatt Hotels Corporation",
+      "sector": "Luxury Hospitality",
+      "featuredOrder": 4,
+      "isMarquee": true
+    },
+    {
+      "clientName": "Radisson Hotel Group",
+      "sector": "Luxury Hospitality",
+      "featuredOrder": 5,
+      "isMarquee": true
+    },
+    {
+      "clientName": "HDFC Bank Ltd.",
+      "sector": "BFSI & Banking",
+      "featuredOrder": 6,
+      "isMarquee": true
+    },
+    {
+      "clientName": "Deutsche Bank",
+      "sector": "BFSI & Banking",
+      "featuredOrder": 7,
+      "isMarquee": true
+    },
+    {
+      "clientName": "Citibank N.A.",
+      "sector": "BFSI & Banking",
+      "featuredOrder": 8,
+      "isMarquee": true
+    },
+    {
+      "clientName": "Motilal Oswal Financial Services",
+      "sector": "BFSI & Banking",
+      "featuredOrder": 9,
+      "isMarquee": true
+    },
+    {
+      "clientName": "Piramal Realty",
+      "sector": "Real Estate",
+      "featuredOrder": 10,
+      "isMarquee": true
+    },
+    {
+      "clientName": "Shoppers Stop Ltd.",
+      "sector": "Retail & Lifestyle",
+      "featuredOrder": 11,
+      "isMarquee": true
+    }
+  ],
+  "mediaFeatures": [
+    {
+      "title": "Cover Story: The Visionary of Form & Finish",
+      "slug": "the-visionary-of-form-and-finish",
+      "mediaType": "Magazine Feature",
+      "publication": "SOH Magazine (Brand Edit Issue)",
+      "publishDate": "2025",
+      "summary": "Chronicles the journey of Mr. Punamchand D. Kularia and how BNP Interiors established itself as India’s foremost luxury contracting and bespoke joinery powerhouse.",
+      "highlightQuote": "Crafting landmark environments requires bridging the timeless wisdom of master carpenters with the mathematical precision of modern CNC automation.",
+      "imagePath": "assets/images/soh/punam-kularia-visionary.jpg",
+      "isFeatured": true,
+      "order": 1
+    },
+    {
+      "title": "Excellence in Hospitality Contracting Award",
+      "slug": "excellence-in-hospitality-contracting-award",
+      "mediaType": "National Award",
+      "publication": "Indian Hospitality Design Awards",
+      "publishDate": "2024",
+      "summary": "Recognized for impeccable execution of palatial guest suites and public spaces at Taj Palace Lucknow and Taj Amer Jaipur.",
+      "highlightQuote": "Honoring unmatched quality in turnkey interior execution and architectural joinery.",
+      "imagePath": "assets/images/portfolio/project_20.jpg",
+      "isFeatured": true,
+      "order": 2
+    }
+  ],
+  "blogPosts": [
+    {
+      "title": "Engineering Palatial Luxury: Turnkey Contracting for 5-Star Heritage Hotels",
+      "slug": "engineering-palatial-luxury-turnkey-contracting-heritage-hotels",
+      "category": "Luxury Hospitality",
+      "author": "BNP Studio",
+      "publishedDate": "2026-01-15",
+      "readTime": "6 min read",
+      "excerpt": "How BNP Interiors translates intricate architectural motifs into durable, fire-retardant, acoustically certified installations for landmark hospitality destinations.",
+      "content": "<p>Hospitality spaces require an uncompromising synthesis of aesthetic luxury and institutional resilience. In this technical breakdown, we explore how 3D BIM clash detection and off-site pre-finishing reduce on-site snag lists by over 80%.</p>",
+      "imagePath": "assets/images/portfolio/project_20.jpg",
+      "isFeatured": true
+    },
+    {
+      "title": "The Role of In-House German CNC Automation in Bespoke Joinery",
+      "slug": "role-of-in-house-cnc-automation-bespoke-joinery",
+      "category": "Manufacturing",
+      "author": "BNP Engineering Team",
+      "publishedDate": "2026-02-10",
+      "readTime": "5 min read",
+      "excerpt": "Inside our 50,000 sq. ft. Navi Mumbai facility: examining how robotic spray lines and 5-axis CNC routing ensure micron-level tolerances.",
+      "content": "<p>Off-site manufacturing is the cornerstone of modern turnkey contracting. By producing dry-mockup assemblies in controlled conditions, client handover timelines are drastically accelerated.</p>",
+      "imagePath": "assets/images/portfolio/project_22.jpg",
+      "isFeatured": true
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "What is BNP Interiors turnkey general contracting scope?",
+      "answer": "We provide full single-point accountability covering civil modifications, drywalling, MEP integration, ceiling systems, acoustic treatments, bespoke fixed joinery, and custom furniture manufacturing.",
+      "category": "General Contracting",
+      "order": 1
+    },
+    {
+      "question": "How does your Navi Mumbai factory accelerate site execution?",
+      "answer": "By manufacturing over 70% of joinery, panelling, and casegoods off-site in our 50,000 sq. ft. facility with German CNC machinery, on-site installation time and dust/noise are reduced by more than half.",
+      "category": "Manufacturing",
+      "order": 2
+    },
+    {
+      "question": "Do you manage statutory approvals and BIM coordination?",
+      "answer": "Yes. Our specialized in-house BIM and MEP teams coordinate clash detection and work hand-in-hand with project management consultants (PMCs) and architects.",
+      "category": "BIM & Engineering",
+      "order": 3
+    },
+    {
+      "question": "What is the typical project size and geographical coverage?",
+      "answer": "We execute luxury projects ranging from 10,000 sq. ft. to over 500,000 sq. ft. across 18+ Indian states with dedicated resident site engineers.",
+      "category": "Capabilities",
+      "order": 4
+    }
+  ],
+  "ctaSection": {
+    "kicker": "COLLABORATE WITH BNP INTERIORS",
+    "headline": "Ready to Bring Your Architectural Vision to Life?",
+    "subheadline": "Partner with India’s premier luxury civil and interior contracting specialists for seamless turnkey delivery, unparalleled craftsmanship, and precision execution.",
+    "primaryButtonText": "Initiate Tender / Contact Us",
+    "primaryButtonLink": "contact.html",
+    "secondaryButtonText": "Explore Portfolio",
+    "secondaryButtonLink": "projects.html",
+    "bgImagePath": "assets/images/portfolio/project_20.jpg"
+  },
+  "projects": [
+    {
+      "name": "Taj Palace",
+      "slug": "taj-palace-1",
+      "sector": "Palaces & Heritage",
+      "location": "Lucknow, Uttar Pradesh",
+      "scope": "All Public Areas, Presidential Suites & Guest Rooms",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Palace in Lucknow, Uttar Pradesh, covering All Public Areas, Presidential Suites & Guest Rooms.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Palace</strong> located at Lucknow, Uttar Pradesh.</p><p>Scope of work spanned All Public Areas, Presidential Suites & Guest Rooms, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_20.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_20.jpg"
+      ],
+      "isFeatured": true,
+      "featuredOrder": 1,
+      "status": "Completed"
+    },
+    {
+      "name": "Ayodhyam",
+      "slug": "ayodhyam-2",
+      "sector": "Palaces & Heritage",
+      "location": "Ayodhya, Uttar Pradesh",
+      "scope": "All Public Areas & Luxury Guest Rooms",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Ayodhyam in Ayodhya, Uttar Pradesh, covering All Public Areas & Luxury Guest Rooms.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Ayodhyam</strong> located at Ayodhya, Uttar Pradesh.</p><p>Scope of work spanned All Public Areas & Luxury Guest Rooms, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_21.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_21.jpg"
+      ],
+      "isFeatured": true,
+      "featuredOrder": 2,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Ganga Kutir",
+      "slug": "taj-ganga-kutir-3",
+      "sector": "Palaces & Heritage",
+      "location": "Raichak, West Bengal",
+      "scope": "All Public Areas, Specialty Restaurants & Presidential Suites",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Ganga Kutir in Raichak, West Bengal, covering All Public Areas, Specialty Restaurants & Presidential Suites.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Ganga Kutir</strong> located at Raichak, West Bengal.</p><p>Scope of work spanned All Public Areas, Specialty Restaurants & Presidential Suites, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_22.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/taj_ganga_kutir_raichak_west_bengal/1_1.jpg",
+        "assets/images/portfolio/taj_ganga_kutir_raichak_west_bengal/1_3.jpg"
+      ],
+      "isFeatured": true,
+      "featuredOrder": 3,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Ganga Kutir (Phase II)",
+      "slug": "taj-ganga-kutir-phase-ii-4",
+      "sector": "Palaces & Heritage",
+      "location": "Raichak, West Bengal",
+      "scope": "150 Guest Rooms, 10 Luxury Villas & Lobbies",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Ganga Kutir (Phase II) in Raichak, West Bengal, covering 150 Guest Rooms, 10 Luxury Villas & Lobbies.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Ganga Kutir (Phase II)</strong> located at Raichak, West Bengal.</p><p>Scope of work spanned 150 Guest Rooms, 10 Luxury Villas & Lobbies, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_23.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_23.jpg"
+      ],
+      "isFeatured": true,
+      "featuredOrder": 4,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Puri Resort & Spa",
+      "slug": "taj-puri-resort-spa-5",
+      "sector": "Luxury Hospitality",
+      "location": "Puri, Odisha",
+      "scope": "Guest Rooms, Deluxe Suites & Grand Ballroom",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Puri Resort & Spa in Puri, Odisha, covering Guest Rooms, Deluxe Suites & Grand Ballroom.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Puri Resort & Spa</strong> located at Puri, Odisha.</p><p>Scope of work spanned Guest Rooms, Deluxe Suites & Grand Ballroom, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_24.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_24.jpg"
+      ],
+      "isFeatured": true,
+      "featuredOrder": 5,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Puri Resort & Spa (Phase II)",
+      "slug": "taj-puri-resort-spa-phase-ii-6",
+      "sector": "Luxury Hospitality",
+      "location": "Puri, Odisha",
+      "scope": "Specialty Restaurant, Spa, Fitness Center & Reception",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Puri Resort & Spa (Phase II) in Puri, Odisha, covering Specialty Restaurant, Spa, Fitness Center & Reception.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Puri Resort & Spa (Phase II)</strong> located at Puri, Odisha.</p><p>Scope of work spanned Specialty Restaurant, Spa, Fitness Center & Reception, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_25.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_25.jpg"
+      ],
+      "isFeatured": true,
+      "featuredOrder": 6,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Gorbandh Palace",
+      "slug": "taj-gorbandh-palace-7",
+      "sector": "Palaces & Heritage",
+      "location": "Jaisalmer, Rajasthan",
+      "scope": "Guest Rooms, Executive Suites & All-Day Dining",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Gorbandh Palace in Jaisalmer, Rajasthan, covering Guest Rooms, Executive Suites & All-Day Dining.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Gorbandh Palace</strong> located at Jaisalmer, Rajasthan.</p><p>Scope of work spanned Guest Rooms, Executive Suites & All-Day Dining, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_26.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__1.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__10.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__11.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__12.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__13.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__14.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__15.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__16.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__2.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__3.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__4.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__5.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__6.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__7.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__8.jpg",
+        "assets/images/portfolio/taj_gorbandh_palace_jaisalmer_rajasthan/gorbandh_1__9.jpg"
+      ],
+      "isFeatured": true,
+      "featuredOrder": 7,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Gorbandh Palace (Phase II)",
+      "slug": "taj-gorbandh-palace-phase-ii-8",
+      "sector": "Palaces & Heritage",
+      "location": "Jaisalmer, Rajasthan",
+      "scope": "Library Bar Lounge, Specialty Restaurant, Spa & Gym",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Gorbandh Palace (Phase II) in Jaisalmer, Rajasthan, covering Library Bar Lounge, Specialty Restaurant, Spa & Gym.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Gorbandh Palace (Phase II)</strong> located at Jaisalmer, Rajasthan.</p><p>Scope of work spanned Library Bar Lounge, Specialty Restaurant, Spa & Gym, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_27.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_27.jpg"
+      ],
+      "isFeatured": true,
+      "featuredOrder": 8,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Amer",
+      "slug": "taj-amer-9",
+      "sector": "Luxury Hospitality",
+      "location": "Jaipur, Rajasthan",
+      "scope": "173 King Rooms, 52 Twin Rooms & 19 Suites",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Amer in Jaipur, Rajasthan, covering 173 King Rooms, 52 Twin Rooms & 19 Suites.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Amer</strong> located at Jaipur, Rajasthan.</p><p>Scope of work spanned 173 King Rooms, 52 Twin Rooms & 19 Suites, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_28.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/taj_amer_jaipur_rajasthan/amer_1__1.jpg",
+        "assets/images/portfolio/taj_amer_jaipur_rajasthan/amer_1__2.jpg",
+        "assets/images/portfolio/taj_amer_jaipur_rajasthan/amer_1__3.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 9,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Amer (Phase II)",
+      "slug": "taj-amer-phase-ii-10",
+      "sector": "Luxury Hospitality",
+      "location": "Jaipur, Rajasthan",
+      "scope": "Spa & Fitness Centre, The Executive Club & Boardrooms",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Amer (Phase II) in Jaipur, Rajasthan, covering Spa & Fitness Centre, The Executive Club & Boardrooms.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Amer (Phase II)</strong> located at Jaipur, Rajasthan.</p><p>Scope of work spanned Spa & Fitness Centre, The Executive Club & Boardrooms, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_29.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_29.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 10,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Amer (Phase III)",
+      "slug": "taj-amer-phase-iii-11",
+      "sector": "Luxury Hospitality",
+      "location": "Jaipur, Rajasthan",
+      "scope": "Grand Ballrooms, Pre-Function Area & Guest Lobbies",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Amer (Phase III) in Jaipur, Rajasthan, covering Grand Ballrooms, Pre-Function Area & Guest Lobbies.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Amer (Phase III)</strong> located at Jaipur, Rajasthan.</p><p>Scope of work spanned Grand Ballrooms, Pre-Function Area & Guest Lobbies, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_30.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_30.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 11,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Amer (Spa & Retail)",
+      "slug": "taj-amer-spa-retail-12",
+      "sector": "Commercial Retail",
+      "location": "Jaipur, Rajasthan",
+      "scope": "Spa Lobbies, Reception, Treatment Rooms & Yoga Studio",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Amer (Spa & Retail) in Jaipur, Rajasthan, covering Spa Lobbies, Reception, Treatment Rooms & Yoga Studio.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Amer (Spa & Retail)</strong> located at Jaipur, Rajasthan.</p><p>Scope of work spanned Spa Lobbies, Reception, Treatment Rooms & Yoga Studio, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_31.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_31.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 12,
+      "status": "Completed"
+    },
+    {
+      "name": "The Chambers, Taj Mahal Palace",
+      "slug": "the-chambers-taj-mahal-palace-13",
+      "sector": "Palaces & Heritage",
+      "location": "Mumbai, Maharashtra",
+      "scope": "Executive Waiting Area, Dining & Lift Lobbies",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for The Chambers, Taj Mahal Palace in Mumbai, Maharashtra, covering Executive Waiting Area, Dining & Lift Lobbies.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>The Chambers, Taj Mahal Palace</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned Executive Waiting Area, Dining & Lift Lobbies, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_32.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_32.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 13,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Mahal Palace (Conference Suites)",
+      "slug": "taj-mahal-palace-conference-suites-14",
+      "sector": "Palaces & Heritage",
+      "location": "Mumbai, Maharashtra",
+      "scope": "Premium Boardrooms & Conference Rooms",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Mahal Palace (Conference Suites) in Mumbai, Maharashtra, covering Premium Boardrooms & Conference Rooms.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Mahal Palace (Conference Suites)</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned Premium Boardrooms & Conference Rooms, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_33.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_33.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 14,
+      "status": "Completed"
+    },
+    {
+      "name": "Taj Mahal Palace (Private Lounges)",
+      "slug": "taj-mahal-palace-private-lounges-15",
+      "sector": "Palaces & Heritage",
+      "location": "Mumbai, Maharashtra",
+      "scope": "Elite Members' Lounges & Dining Spaces",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Taj Mahal Palace (Private Lounges) in Mumbai, Maharashtra, covering Elite Members' Lounges & Dining Spaces.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Taj Mahal Palace (Private Lounges)</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned Elite Members' Lounges & Dining Spaces, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_34.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_34.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 15,
+      "status": "Completed"
+    },
+    {
+      "name": "SeleQtions by Taj — Cidade de Goa",
+      "slug": "seleqtions-by-taj-cidade-de-goa-16",
+      "sector": "Luxury Hospitality",
+      "location": "Goa",
+      "scope": "Public Areas, Restaurants, Grand Ballroom & BOH Areas",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for SeleQtions by Taj — Cidade de Goa in Goa, covering Public Areas, Restaurants, Grand Ballroom & BOH Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>SeleQtions by Taj — Cidade de Goa</strong> located at Goa.</p><p>Scope of work spanned Public Areas, Restaurants, Grand Ballroom & BOH Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_35.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_35.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 16,
+      "status": "Completed"
+    },
+    {
+      "name": "Vivanta by Taj",
+      "slug": "vivanta-by-taj-17",
+      "sector": "Luxury Hospitality",
+      "location": "Bhubaneswar, Odisha",
+      "scope": "136 Guest Rooms, Specialty Restaurants & Public Areas",
+      "client": "IHCL / Vivanta",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Vivanta by Taj in Bhubaneswar, Odisha, covering 136 Guest Rooms, Specialty Restaurants & Public Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Vivanta by Taj</strong> located at Bhubaneswar, Odisha.</p><p>Scope of work spanned 136 Guest Rooms, Specialty Restaurants & Public Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_36.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_36.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 17,
+      "status": "Completed"
+    },
+    {
+      "name": "Radisson Hotel",
+      "slug": "radisson-hotel-18",
+      "sector": "Luxury Hospitality",
+      "location": "Jamshedpur, Jharkhand",
+      "scope": "Guest Rooms, Premium Suites, Owner's Suite & Ballroom",
+      "client": "Radisson Hotel Group",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Radisson Hotel in Jamshedpur, Jharkhand, covering Guest Rooms, Premium Suites, Owner's Suite & Ballroom.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Radisson Hotel</strong> located at Jamshedpur, Jharkhand.</p><p>Scope of work spanned Guest Rooms, Premium Suites, Owner's Suite & Ballroom, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_37.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_37.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 18,
+      "status": "Completed"
+    },
+    {
+      "name": "Novotel Hotel",
+      "slug": "novotel-hotel-19",
+      "sector": "Luxury Hospitality",
+      "location": "Chennai, Tamil Nadu",
+      "scope": "158 Keys, Bar Area, All-Day Dining & Common Areas",
+      "client": "Accor Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Novotel Hotel in Chennai, Tamil Nadu, covering 158 Keys, Bar Area, All-Day Dining & Common Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Novotel Hotel</strong> located at Chennai, Tamil Nadu.</p><p>Scope of work spanned 158 Keys, Bar Area, All-Day Dining & Common Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_38.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_38.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 19,
+      "status": "Completed"
+    },
+    {
+      "name": "Novotel Hotel",
+      "slug": "novotel-hotel-20",
+      "sector": "Luxury Hospitality",
+      "location": "Hyderabad, Telangana",
+      "scope": "152 Keys, Main Lobby & All Common Areas",
+      "client": "Accor Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Novotel Hotel in Hyderabad, Telangana, covering 152 Keys, Main Lobby & All Common Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Novotel Hotel</strong> located at Hyderabad, Telangana.</p><p>Scope of work spanned 152 Keys, Main Lobby & All Common Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_39.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_39.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 20,
+      "status": "Completed"
+    },
+    {
+      "name": "Radisson Hotel",
+      "slug": "radisson-hotel-21",
+      "sector": "Luxury Hospitality",
+      "location": "Ranchi, Jharkhand",
+      "scope": "Main Lobby, Common Areas, Reception & Guest Rooms",
+      "client": "Radisson Hotel Group",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Radisson Hotel in Ranchi, Jharkhand, covering Main Lobby, Common Areas, Reception & Guest Rooms.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Radisson Hotel</strong> located at Ranchi, Jharkhand.</p><p>Scope of work spanned Main Lobby, Common Areas, Reception & Guest Rooms, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_40.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_40.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 21,
+      "status": "Completed"
+    },
+    {
+      "name": "Marriott Hotel",
+      "slug": "marriott-hotel-22",
+      "sector": "Luxury Hospitality",
+      "location": "Bangalore, Karnataka",
+      "scope": "330 Keys, Lobby, Common Areas & Corridors",
+      "client": "Marriott International",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Marriott Hotel in Bangalore, Karnataka, covering 330 Keys, Lobby, Common Areas & Corridors.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Marriott Hotel</strong> located at Bangalore, Karnataka.</p><p>Scope of work spanned 330 Keys, Lobby, Common Areas & Corridors, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_41.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_41.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 22,
+      "status": "Completed"
+    },
+    {
+      "name": "Hyatt Regency",
+      "slug": "hyatt-regency-23",
+      "sector": "Luxury Hospitality",
+      "location": "Pune, Maharashtra",
+      "scope": "Grand Lobby, Banquet Area, Bar & Pre-Function",
+      "client": "Hyatt Hotels & Resorts",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Hyatt Regency in Pune, Maharashtra, covering Grand Lobby, Banquet Area, Bar & Pre-Function.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Hyatt Regency</strong> located at Pune, Maharashtra.</p><p>Scope of work spanned Grand Lobby, Banquet Area, Bar & Pre-Function, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_42.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/hyatt_regency_pune_maharashtra/HYATT_REGENCY_1__1.png",
+        "assets/images/portfolio/hyatt_regency_pune_maharashtra/HYATT_REGENCY_1__2.png",
+        "assets/images/portfolio/hyatt_regency_pune_maharashtra/HYATT_REGENCY_1__3.png",
+        "assets/images/portfolio/hyatt_regency_pune_maharashtra/HYATT_REGENCY_1__4.png",
+        "assets/images/portfolio/hyatt_regency_pune_maharashtra/HYATT_REGENCY_1__5.png"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 23,
+      "status": "Completed"
+    },
+    {
+      "name": "Hyatt Regency (Phase II)",
+      "slug": "hyatt-regency-phase-ii-24",
+      "sector": "Luxury Hospitality",
+      "location": "Pune, Maharashtra",
+      "scope": "Main Reception, Specialty Restaurant & Common Areas",
+      "client": "Hyatt Hotels & Resorts",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Hyatt Regency (Phase II) in Pune, Maharashtra, covering Main Reception, Specialty Restaurant & Common Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Hyatt Regency (Phase II)</strong> located at Pune, Maharashtra.</p><p>Scope of work spanned Main Reception, Specialty Restaurant & Common Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_43.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_43.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 24,
+      "status": "Completed"
+    },
+    {
+      "name": "Novotel Hotel",
+      "slug": "novotel-hotel-25",
+      "sector": "Luxury Hospitality",
+      "location": "Gurugram, Haryana",
+      "scope": "156 Keys, Waiting Area, All-Day Dining & Conference Rooms",
+      "client": "Accor Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Novotel Hotel in Gurugram, Haryana, covering 156 Keys, Waiting Area, All-Day Dining & Conference Rooms.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Novotel Hotel</strong> located at Gurugram, Haryana.</p><p>Scope of work spanned 156 Keys, Waiting Area, All-Day Dining & Conference Rooms, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_44.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_44.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 25,
+      "status": "Completed"
+    },
+    {
+      "name": "Novotel Hotel",
+      "slug": "novotel-hotel-26",
+      "sector": "Luxury Hospitality",
+      "location": "Pune, Maharashtra",
+      "scope": "300 Keys, All-Day Dining, Specialty Restaurant & Common Areas",
+      "client": "Accor Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Novotel Hotel in Pune, Maharashtra, covering 300 Keys, All-Day Dining, Specialty Restaurant & Common Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Novotel Hotel</strong> located at Pune, Maharashtra.</p><p>Scope of work spanned 300 Keys, All-Day Dining, Specialty Restaurant & Common Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_45.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_45.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 26,
+      "status": "Completed"
+    },
+    {
+      "name": "Jio World Drive Club",
+      "slug": "jio-world-drive-club-27",
+      "sector": "Fine Dining & Clubs",
+      "location": "BKC, Mumbai, Maharashtra",
+      "scope": "Luxe Reception, Members' Lounges & Common Areas",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Jio World Drive Club in BKC, Mumbai, Maharashtra, covering Luxe Reception, Members' Lounges & Common Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Jio World Drive Club</strong> located at BKC, Mumbai, Maharashtra.</p><p>Scope of work spanned Luxe Reception, Members' Lounges & Common Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_46.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_46.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 27,
+      "status": "Completed"
+    },
+    {
+      "name": "Jio World Drive Club (Clubhouse)",
+      "slug": "jio-world-drive-club-clubhouse-28",
+      "sector": "Fine Dining & Clubs",
+      "location": "BKC, Mumbai, Maharashtra",
+      "scope": "14,00,050 Sq. Ft. Members-Only Clubhouse",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Jio World Drive Club (Clubhouse) in BKC, Mumbai, Maharashtra, covering 14,00,050 Sq. Ft. Members-Only Clubhouse.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Jio World Drive Club (Clubhouse)</strong> located at BKC, Mumbai, Maharashtra.</p><p>Scope of work spanned 14,00,050 Sq. Ft. Members-Only Clubhouse, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_47.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_47.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 28,
+      "status": "Completed"
+    },
+    {
+      "name": "Members Only Club",
+      "slug": "members-only-club-29",
+      "sector": "Fine Dining & Clubs",
+      "location": "Hyderabad, Telangana",
+      "scope": "Exclusive Clubhouse Reception & Private Lounges",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Members Only Club in Hyderabad, Telangana, covering Exclusive Clubhouse Reception & Private Lounges.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Members Only Club</strong> located at Hyderabad, Telangana.</p><p>Scope of work spanned Exclusive Clubhouse Reception & Private Lounges, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_48.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_48.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 29,
+      "status": "Completed"
+    },
+    {
+      "name": "Members Only Club (Dining)",
+      "slug": "members-only-club-dining-30",
+      "sector": "Fine Dining & Clubs",
+      "location": "Hyderabad, Telangana",
+      "scope": "Fine Dining Areas, Cigar Lounge & Sports Room",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Members Only Club (Dining) in Hyderabad, Telangana, covering Fine Dining Areas, Cigar Lounge & Sports Room.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Members Only Club (Dining)</strong> located at Hyderabad, Telangana.</p><p>Scope of work spanned Fine Dining Areas, Cigar Lounge & Sports Room, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_49.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_49.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 30,
+      "status": "Completed"
+    },
+    {
+      "name": "L&T Training Centre",
+      "slug": "lt-training-centre-31",
+      "sector": "Luxury Hospitality",
+      "location": "Palava, Maharashtra",
+      "scope": "1,50,000 Sq. Ft. Residential Training Centre",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for L&T Training Centre in Palava, Maharashtra, covering 1,50,000 Sq. Ft. Residential Training Centre.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>L&T Training Centre</strong> located at Palava, Maharashtra.</p><p>Scope of work spanned 1,50,000 Sq. Ft. Residential Training Centre, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_52.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_52.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 31,
+      "status": "Completed"
+    },
+    {
+      "name": "L&T Training Centre (Lobby)",
+      "slug": "lt-training-centre-lobby-32",
+      "sector": "Luxury Hospitality",
+      "location": "Palava, Maharashtra",
+      "scope": "Lobby & Classroom Common Areas",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for L&T Training Centre (Lobby) in Palava, Maharashtra, covering Lobby & Classroom Common Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>L&T Training Centre (Lobby)</strong> located at Palava, Maharashtra.</p><p>Scope of work spanned Lobby & Classroom Common Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_53.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_53.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 32,
+      "status": "Completed"
+    },
+    {
+      "name": "Motilal Oswal Headquarters",
+      "slug": "motilal-oswal-headquarters-33",
+      "sector": "BFSI & Banking",
+      "location": "Ahmedabad, Gujarat",
+      "scope": "95,000 Sq. Ft. Corporate HQ Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Motilal Oswal Headquarters in Ahmedabad, Gujarat, covering 95,000 Sq. Ft. Corporate HQ Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Motilal Oswal Headquarters</strong> located at Ahmedabad, Gujarat.</p><p>Scope of work spanned 95,000 Sq. Ft. Corporate HQ Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_54.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_54.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 33,
+      "status": "Completed"
+    },
+    {
+      "name": "Motilal Oswal Headquarters",
+      "slug": "motilal-oswal-headquarters-34",
+      "sector": "BFSI & Banking",
+      "location": "Mumbai, Maharashtra",
+      "scope": "75,000 Sq. Ft. Executive HQ Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Motilal Oswal Headquarters in Mumbai, Maharashtra, covering 75,000 Sq. Ft. Executive HQ Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Motilal Oswal Headquarters</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned 75,000 Sq. Ft. Executive HQ Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_55.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_55.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 34,
+      "status": "Completed"
+    },
+    {
+      "name": "Wipro Offices",
+      "slug": "wipro-offices-35",
+      "sector": "Corporate Headquarters",
+      "location": "Pan India",
+      "scope": "10,00,000 Sq. Ft. IT Campus Offices Across Major Cities",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Wipro Offices in Pan India, covering 10,00,000 Sq. Ft. IT Campus Offices Across Major Cities.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Wipro Offices</strong> located at Pan India.</p><p>Scope of work spanned 10,00,000 Sq. Ft. IT Campus Offices Across Major Cities, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_56.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_56.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 35,
+      "status": "Completed"
+    },
+    {
+      "name": "L&T Corporate Offices",
+      "slug": "lt-corporate-offices-36",
+      "sector": "Corporate Headquarters",
+      "location": "Pan India",
+      "scope": "4,50,000 Sq. Ft. Corporate Offices (Mumbai & Pune)",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for L&T Corporate Offices in Pan India, covering 4,50,000 Sq. Ft. Corporate Offices (Mumbai & Pune).",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>L&T Corporate Offices</strong> located at Pan India.</p><p>Scope of work spanned 4,50,000 Sq. Ft. Corporate Offices (Mumbai & Pune), crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_57.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_57.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 36,
+      "status": "Completed"
+    },
+    {
+      "name": "TCS IT Offices",
+      "slug": "tcs-it-offices-37",
+      "sector": "Corporate Headquarters",
+      "location": "Pan India",
+      "scope": "35,00,000 Sq. Ft. IT & Corporate Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for TCS IT Offices in Pan India, covering 35,00,000 Sq. Ft. IT & Corporate Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>TCS IT Offices</strong> located at Pan India.</p><p>Scope of work spanned 35,00,000 Sq. Ft. IT & Corporate Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_58.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_58.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 37,
+      "status": "Completed"
+    },
+    {
+      "name": "Reliance Corporate Offices",
+      "slug": "reliance-corporate-offices-38",
+      "sector": "Corporate Headquarters",
+      "location": "Pan India",
+      "scope": "35,00,000 Sq. Ft. Corporate Spaces",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Reliance Corporate Offices in Pan India, covering 35,00,000 Sq. Ft. Corporate Spaces.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Reliance Corporate Offices</strong> located at Pan India.</p><p>Scope of work spanned 35,00,000 Sq. Ft. Corporate Spaces, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_59.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_59.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 38,
+      "status": "Completed"
+    },
+    {
+      "name": "Adani Corporate Offices",
+      "slug": "adani-corporate-offices-39",
+      "sector": "Corporate Headquarters",
+      "location": "Pan India",
+      "scope": "35,00,000 Sq. Ft. Corporate Spaces",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Adani Corporate Offices in Pan India, covering 35,00,000 Sq. Ft. Corporate Spaces.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Adani Corporate Offices</strong> located at Pan India.</p><p>Scope of work spanned 35,00,000 Sq. Ft. Corporate Spaces, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_60.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_60.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 39,
+      "status": "Completed"
+    },
+    {
+      "name": "HDFC Bank Offices",
+      "slug": "hdfc-bank-offices-40",
+      "sector": "BFSI & Banking",
+      "location": "Pan India",
+      "scope": "35,00,000 Sq. Ft. Banking Branches (Bhubaneswar & Kolkata)",
+      "client": "HDFC Bank Ltd.",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for HDFC Bank Offices in Pan India, covering 35,00,000 Sq. Ft. Banking Branches (Bhubaneswar & Kolkata).",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>HDFC Bank Offices</strong> located at Pan India.</p><p>Scope of work spanned 35,00,000 Sq. Ft. Banking Branches (Bhubaneswar & Kolkata), crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_61.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_61.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 40,
+      "status": "Completed"
+    },
+    {
+      "name": "ICICI Bank Offices",
+      "slug": "icici-bank-offices-41",
+      "sector": "BFSI & Banking",
+      "location": "Pan India",
+      "scope": "10,00,000 Sq. Ft. Banking Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for ICICI Bank Offices in Pan India, covering 10,00,000 Sq. Ft. Banking Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>ICICI Bank Offices</strong> located at Pan India.</p><p>Scope of work spanned 10,00,000 Sq. Ft. Banking Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_62.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_62.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 41,
+      "status": "Completed"
+    },
+    {
+      "name": "HSBC Bank Offices",
+      "slug": "hsbc-bank-offices-42",
+      "sector": "BFSI & Banking",
+      "location": "Pan India",
+      "scope": "15,00,000 Sq. Ft. Corporate Banking Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for HSBC Bank Offices in Pan India, covering 15,00,000 Sq. Ft. Corporate Banking Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>HSBC Bank Offices</strong> located at Pan India.</p><p>Scope of work spanned 15,00,000 Sq. Ft. Corporate Banking Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_63.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_63.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 42,
+      "status": "Completed"
+    },
+    {
+      "name": "L&T Headquarters",
+      "slug": "lt-headquarters-43",
+      "sector": "Corporate Headquarters",
+      "location": "Mumbai, Maharashtra",
+      "scope": "Executive Corporate Headquarters & Boardrooms",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for L&T Headquarters in Mumbai, Maharashtra, covering Executive Corporate Headquarters & Boardrooms.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>L&T Headquarters</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned Executive Corporate Headquarters & Boardrooms, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_64.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_64.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 43,
+      "status": "Completed"
+    },
+    {
+      "name": "L&T Headquarters (Lobby)",
+      "slug": "lt-headquarters-lobby-44",
+      "sector": "Corporate Headquarters",
+      "location": "Mumbai, Maharashtra",
+      "scope": "Double-Height Entrance Lobby & Waiting Area",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for L&T Headquarters (Lobby) in Mumbai, Maharashtra, covering Double-Height Entrance Lobby & Waiting Area.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>L&T Headquarters (Lobby)</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned Double-Height Entrance Lobby & Waiting Area, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_65.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_65.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 44,
+      "status": "Completed"
+    },
+    {
+      "name": "Wipro Campus (Block A)",
+      "slug": "wipro-campus-block-a-45",
+      "sector": "Luxury Hospitality",
+      "location": "Pune, Maharashtra",
+      "scope": "3,00,000 Sq. Ft. Corporate IT Campus Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Wipro Campus (Block A) in Pune, Maharashtra, covering 3,00,000 Sq. Ft. Corporate IT Campus Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Wipro Campus (Block A)</strong> located at Pune, Maharashtra.</p><p>Scope of work spanned 3,00,000 Sq. Ft. Corporate IT Campus Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_66.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_66.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 45,
+      "status": "Completed"
+    },
+    {
+      "name": "Wipro Campus (Block B)",
+      "slug": "wipro-campus-block-b-46",
+      "sector": "Luxury Hospitality",
+      "location": "Pune, Maharashtra",
+      "scope": "2,00,000 Sq. Ft. Corporate IT Campus Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Wipro Campus (Block B) in Pune, Maharashtra, covering 2,00,000 Sq. Ft. Corporate IT Campus Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Wipro Campus (Block B)</strong> located at Pune, Maharashtra.</p><p>Scope of work spanned 2,00,000 Sq. Ft. Corporate IT Campus Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_67.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_67.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 46,
+      "status": "Completed"
+    },
+    {
+      "name": "Wipro Campus (Block C)",
+      "slug": "wipro-campus-block-c-47",
+      "sector": "Luxury Hospitality",
+      "location": "Pune, Maharashtra",
+      "scope": "1,50,000 Sq. Ft. Corporate IT Campus Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Wipro Campus (Block C) in Pune, Maharashtra, covering 1,50,000 Sq. Ft. Corporate IT Campus Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Wipro Campus (Block C)</strong> located at Pune, Maharashtra.</p><p>Scope of work spanned 1,50,000 Sq. Ft. Corporate IT Campus Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_68.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_68.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 47,
+      "status": "Completed"
+    },
+    {
+      "name": "Wipro Campus (Block D)",
+      "slug": "wipro-campus-block-d-48",
+      "sector": "Luxury Hospitality",
+      "location": "Pune, Maharashtra",
+      "scope": "3,00,000 Sq. Ft. Corporate IT Campus Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Wipro Campus (Block D) in Pune, Maharashtra, covering 3,00,000 Sq. Ft. Corporate IT Campus Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Wipro Campus (Block D)</strong> located at Pune, Maharashtra.</p><p>Scope of work spanned 3,00,000 Sq. Ft. Corporate IT Campus Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_69.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_69.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 48,
+      "status": "Completed"
+    },
+    {
+      "name": "UST Global Kerala HQ",
+      "slug": "ust-global-kerala-hq-49",
+      "sector": "Luxury Hospitality",
+      "location": "Kerala",
+      "scope": "13,00,000 Sq. Ft. IT Regional Headquarters",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for UST Global Kerala HQ in Kerala, covering 13,00,000 Sq. Ft. IT Regional Headquarters.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>UST Global Kerala HQ</strong> located at Kerala.</p><p>Scope of work spanned 13,00,000 Sq. Ft. IT Regional Headquarters, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_70.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_70.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 49,
+      "status": "Completed"
+    },
+    {
+      "name": "UST Global Kerala HQ (Phase II)",
+      "slug": "ust-global-kerala-hq-phase-ii-50",
+      "sector": "Luxury Hospitality",
+      "location": "Kerala",
+      "scope": "2,00,000 Sq. Ft. Regional Office Spaces",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for UST Global Kerala HQ (Phase II) in Kerala, covering 2,00,000 Sq. Ft. Regional Office Spaces.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>UST Global Kerala HQ (Phase II)</strong> located at Kerala.</p><p>Scope of work spanned 2,00,000 Sq. Ft. Regional Office Spaces, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_71.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_71.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 50,
+      "status": "Completed"
+    },
+    {
+      "name": "L&T Offices",
+      "slug": "lt-offices-51",
+      "sector": "Corporate Headquarters",
+      "location": "Kolkata, West Bengal",
+      "scope": "1,00,000 Sq. Ft. Regional Corporate Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for L&T Offices in Kolkata, West Bengal, covering 1,00,000 Sq. Ft. Regional Corporate Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>L&T Offices</strong> located at Kolkata, West Bengal.</p><p>Scope of work spanned 1,00,000 Sq. Ft. Regional Corporate Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_72.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_72.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 51,
+      "status": "Completed"
+    },
+    {
+      "name": "Adani Headquarters",
+      "slug": "adani-headquarters-52",
+      "sector": "Corporate Headquarters",
+      "location": "Noida, Uttar Pradesh",
+      "scope": "1,00,000 Sq. Ft. Regional Headquarters Offices",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Adani Headquarters in Noida, Uttar Pradesh, covering 1,00,000 Sq. Ft. Regional Headquarters Offices.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Adani Headquarters</strong> located at Noida, Uttar Pradesh.</p><p>Scope of work spanned 1,00,000 Sq. Ft. Regional Headquarters Offices, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_73.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_73.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 52,
+      "status": "Completed"
+    },
+    {
+      "name": "Reliance Headquarters",
+      "slug": "reliance-headquarters-53",
+      "sector": "Corporate Headquarters",
+      "location": "Mumbai, Maharashtra",
+      "scope": "2,50,000 Sq. Ft. Corporate Headquarters",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Reliance Headquarters in Mumbai, Maharashtra, covering 2,50,000 Sq. Ft. Corporate Headquarters.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Reliance Headquarters</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned 2,50,000 Sq. Ft. Corporate Headquarters, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_74.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_74.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 53,
+      "status": "Completed"
+    },
+    {
+      "name": "Dhirubhai Ambani International School",
+      "slug": "dhirubhai-ambani-international-school-54",
+      "sector": "Luxury Hospitality",
+      "location": "BKC, Mumbai, Maharashtra",
+      "scope": "Full Campus Interiors & Classroom Spaces",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Dhirubhai Ambani International School in BKC, Mumbai, Maharashtra, covering Full Campus Interiors & Classroom Spaces.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Dhirubhai Ambani International School</strong> located at BKC, Mumbai, Maharashtra.</p><p>Scope of work spanned Full Campus Interiors & Classroom Spaces, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_76.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_76.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 54,
+      "status": "Completed"
+    },
+    {
+      "name": "Amrita Hospitals (AIMS)",
+      "slug": "amrita-hospitals-aims-55",
+      "sector": "Luxury Hospitality",
+      "location": "Faridabad, Haryana",
+      "scope": "9,00,000 Sq. Ft. Turnkey Hospital, 302 ICUs, 4 OT Rooms",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Amrita Hospitals (AIMS) in Faridabad, Haryana, covering 9,00,000 Sq. Ft. Turnkey Hospital, 302 ICUs, 4 OT Rooms.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Amrita Hospitals (AIMS)</strong> located at Faridabad, Haryana.</p><p>Scope of work spanned 9,00,000 Sq. Ft. Turnkey Hospital, 302 ICUs, 4 OT Rooms, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_77.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_77.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 55,
+      "status": "Completed"
+    },
+    {
+      "name": "DB Mall",
+      "slug": "db-mall-56",
+      "sector": "Commercial Retail",
+      "location": "Bhopal, Madhya Pradesh",
+      "scope": "15,00,000 Sq. Ft. Shopping Centre Public Areas",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for DB Mall in Bhopal, Madhya Pradesh, covering 15,00,000 Sq. Ft. Shopping Centre Public Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>DB Mall</strong> located at Bhopal, Madhya Pradesh.</p><p>Scope of work spanned 15,00,000 Sq. Ft. Shopping Centre Public Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_78.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_78.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 56,
+      "status": "Completed"
+    },
+    {
+      "name": "DB Mall (Phase II)",
+      "slug": "db-mall-phase-ii-57",
+      "sector": "Commercial Retail",
+      "location": "Ranchi, Jharkhand",
+      "scope": "8,00,000 Sq. Ft. Shopping Centre Interiors",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for DB Mall (Phase II) in Ranchi, Jharkhand, covering 8,00,000 Sq. Ft. Shopping Centre Interiors.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>DB Mall (Phase II)</strong> located at Ranchi, Jharkhand.</p><p>Scope of work spanned 8,00,000 Sq. Ft. Shopping Centre Interiors, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_79.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_79.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 57,
+      "status": "Completed"
+    },
+    {
+      "name": "Shoppers Stop",
+      "slug": "shoppers-stop-58",
+      "sector": "Commercial Retail",
+      "location": "Mumbai, Maharashtra",
+      "scope": "1,50,000 Sq. Ft. Retail Store Layout & Furniture",
+      "client": "Shoppers Stop Ltd.",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Shoppers Stop in Mumbai, Maharashtra, covering 1,50,000 Sq. Ft. Retail Store Layout & Furniture.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Shoppers Stop</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned 1,50,000 Sq. Ft. Retail Store Layout & Furniture, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_80.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_80.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 58,
+      "status": "Completed"
+    },
+    {
+      "name": "Shoppers Stop (Pan India)",
+      "slug": "shoppers-stop-pan-india-59",
+      "sector": "Commercial Retail",
+      "location": "Pan India",
+      "scope": "20,00,000 Sq. Ft. Turnkey Retail Outlets (40 Stores)",
+      "client": "Shoppers Stop Ltd.",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Shoppers Stop (Pan India) in Pan India, covering 20,00,000 Sq. Ft. Turnkey Retail Outlets (40 Stores).",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Shoppers Stop (Pan India)</strong> located at Pan India.</p><p>Scope of work spanned 20,00,000 Sq. Ft. Turnkey Retail Outlets (40 Stores), crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_81.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_81.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 59,
+      "status": "Completed"
+    },
+    {
+      "name": "Luxe Retail Mall",
+      "slug": "luxe-retail-mall-60",
+      "sector": "Commercial Retail",
+      "location": "Delhi",
+      "scope": "6,00,000 Sq. Ft. Shopping Centre Atrium & Retail Layouts",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Luxe Retail Mall in Delhi, covering 6,00,000 Sq. Ft. Shopping Centre Atrium & Retail Layouts.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Luxe Retail Mall</strong> located at Delhi.</p><p>Scope of work spanned 6,00,000 Sq. Ft. Shopping Centre Atrium & Retail Layouts, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_82.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_82.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 60,
+      "status": "Completed"
+    },
+    {
+      "name": "Celebrity Cricketer Home",
+      "slug": "celebrity-cricketer-home-61",
+      "sector": "Luxury Hospitality",
+      "location": "Bandra, Mumbai, Maharashtra",
+      "scope": "45,000 Sq. Ft. Ultra-Luxury Exclusive Multi-Storey Residence",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Celebrity Cricketer Home in Bandra, Mumbai, Maharashtra, covering 45,000 Sq. Ft. Ultra-Luxury Exclusive Multi-Storey Residence.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Celebrity Cricketer Home</strong> located at Bandra, Mumbai, Maharashtra.</p><p>Scope of work spanned 45,000 Sq. Ft. Ultra-Luxury Exclusive Multi-Storey Residence, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_83.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_83.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 61,
+      "status": "Completed"
+    },
+    {
+      "name": "MD of the Publishing House",
+      "slug": "md-of-the-publishing-house-62",
+      "sector": "Luxury Hospitality",
+      "location": "New Delhi",
+      "scope": "15,00,000 Sq. Ft. Elite Residential Estate",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for MD of the Publishing House in New Delhi, covering 15,00,000 Sq. Ft. Elite Residential Estate.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>MD of the Publishing House</strong> located at New Delhi.</p><p>Scope of work spanned 15,00,000 Sq. Ft. Elite Residential Estate, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_84.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_84.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 62,
+      "status": "Completed"
+    },
+    {
+      "name": "MD of the Publishing House (Lobby)",
+      "slug": "md-of-the-publishing-house-lobby-63",
+      "sector": "Luxury Hospitality",
+      "location": "New Delhi",
+      "scope": "15,00,000 Sq. Ft. Residential Reception & Dining Areas",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for MD of the Publishing House (Lobby) in New Delhi, covering 15,00,000 Sq. Ft. Residential Reception & Dining Areas.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>MD of the Publishing House (Lobby)</strong> located at New Delhi.</p><p>Scope of work spanned 15,00,000 Sq. Ft. Residential Reception & Dining Areas, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_85.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_85.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 63,
+      "status": "Completed"
+    },
+    {
+      "name": "Reliance Apartment Building",
+      "slug": "reliance-apartment-building-64",
+      "sector": "Luxury Hospitality",
+      "location": "Mumbai, Maharashtra",
+      "scope": "Turnkey Luxury 3 BHK, 4 BHK, and 5 BHK Apartments",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Reliance Apartment Building in Mumbai, Maharashtra, covering Turnkey Luxury 3 BHK, 4 BHK, and 5 BHK Apartments.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Reliance Apartment Building</strong> located at Mumbai, Maharashtra.</p><p>Scope of work spanned Turnkey Luxury 3 BHK, 4 BHK, and 5 BHK Apartments, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_86.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_86.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 64,
+      "status": "Completed"
+    },
+    {
+      "name": "MD and Chairman of RIL",
+      "slug": "md-and-chairman-of-ril-65",
+      "sector": "Luxury Hospitality",
+      "location": "Jamnagar, Gujarat",
+      "scope": "15,00,000 Sq. Ft. Private Residential Estate",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for MD and Chairman of RIL in Jamnagar, Gujarat, covering 15,00,000 Sq. Ft. Private Residential Estate.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>MD and Chairman of RIL</strong> located at Jamnagar, Gujarat.</p><p>Scope of work spanned 15,00,000 Sq. Ft. Private Residential Estate, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_87.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_87.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 65,
+      "status": "Completed"
+    },
+    {
+      "name": "Indian Accent",
+      "slug": "indian-accent-66",
+      "sector": "Fine Dining & Clubs",
+      "location": "New Delhi",
+      "scope": "Turnkey Interior Fit-out for India's Best Fine-Dining Restaurant",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Indian Accent in New Delhi, covering Turnkey Interior Fit-out for India's Best Fine-Dining Restaurant.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Indian Accent</strong> located at New Delhi.</p><p>Scope of work spanned Turnkey Interior Fit-out for India's Best Fine-Dining Restaurant, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_93.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/indian_accent_nmacc_bkc_mumbai_maharashtra/INDIAN_ACCENT_1_1.jpg",
+        "assets/images/portfolio/indian_accent_nmacc_bkc_mumbai_maharashtra/INDIAN_ACCENT_1_2.jpg",
+        "assets/images/portfolio/indian_accent_nmacc_bkc_mumbai_maharashtra/INDIAN_ACCENT_1_3.jpg",
+        "assets/images/portfolio/indian_accent_nmacc_bkc_mumbai_maharashtra/INDIAN_ACCENT_1_4.jpg",
+        "assets/images/portfolio/indian_accent_nmacc_bkc_mumbai_maharashtra/INDIAN_ACCENT_1_5.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 66,
+      "status": "Completed"
+    },
+    {
+      "name": "Citibank Corporate Offices",
+      "slug": "citibank-corporate-offices-67",
+      "sector": "BFSI & Banking",
+      "location": "Pan India",
+      "scope": "Space Planning & Interior fit-out for Banking Branches",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Citibank Corporate Offices in Pan India, covering Space Planning & Interior fit-out for Banking Branches.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Citibank Corporate Offices</strong> located at Pan India.</p><p>Scope of work spanned Space Planning & Interior fit-out for Banking Branches, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_94.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_94.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 67,
+      "status": "Completed"
+    },
+    {
+      "name": "BNP Paribas Headquarters",
+      "slug": "bnp-paribas-headquarters-68",
+      "sector": "Corporate Headquarters",
+      "location": "Mumbai & Pune",
+      "scope": "1,50,000 Sq. Ft. Corporate Banking Headquarters",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for BNP Paribas Headquarters in Mumbai & Pune, covering 1,50,000 Sq. Ft. Corporate Banking Headquarters.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>BNP Paribas Headquarters</strong> located at Mumbai & Pune.</p><p>Scope of work spanned 1,50,000 Sq. Ft. Corporate Banking Headquarters, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_95.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_95.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 68,
+      "status": "Completed"
+    },
+    {
+      "name": "Samhi Hotels Portfolio",
+      "slug": "samhi-hotels-portfolio-69",
+      "sector": "Luxury Hospitality",
+      "location": "Pan India",
+      "scope": "2,500 Guest Rooms & Public Suites Complete Fit-out",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Samhi Hotels Portfolio in Pan India, covering 2,500 Guest Rooms & Public Suites Complete Fit-out.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Samhi Hotels Portfolio</strong> located at Pan India.</p><p>Scope of work spanned 2,500 Guest Rooms & Public Suites Complete Fit-out, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_96.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_96.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 69,
+      "status": "Completed"
+    },
+    {
+      "name": "Vantara Niwas",
+      "slug": "vantara-niwas-70",
+      "sector": "Luxury Hospitality",
+      "location": "Jamnagar, Gujarat",
+      "scope": "Ultra-Luxury Private Estate Interiors & Fit-out",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Vantara Niwas in Jamnagar, Gujarat, covering Ultra-Luxury Private Estate Interiors & Fit-out.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Vantara Niwas</strong> located at Jamnagar, Gujarat.</p><p>Scope of work spanned Ultra-Luxury Private Estate Interiors & Fit-out, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_97.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_97.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 70,
+      "status": "Completed"
+    },
+    {
+      "name": "BNP Factory Craft Village",
+      "slug": "bnp-factory-craft-village-71",
+      "sector": "High-End Residential",
+      "location": "Rajasthan",
+      "scope": "27-Acre state-of-the-art Furniture Manufacturing plant & Craft Village",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for BNP Factory Craft Village in Rajasthan, covering 27-Acre state-of-the-art Furniture Manufacturing plant & Craft Village.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>BNP Factory Craft Village</strong> located at Rajasthan.</p><p>Scope of work spanned 27-Acre state-of-the-art Furniture Manufacturing plant & Craft Village, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_98.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_98.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 71,
+      "status": "Completed"
+    },
+    {
+      "name": "Deutsche Bank Offices",
+      "slug": "deutsche-bank-offices-72",
+      "sector": "BFSI & Banking",
+      "location": "Pan India",
+      "scope": "Turnkey Interior Fit-out & High-Security Transaction Hubs",
+      "client": "IHCL / Taj Hotels",
+      "year": "2022 - 2024",
+      "shortDescription": "Exquisite turnkey civil and interior execution for Deutsche Bank Offices in Pan India, covering Turnkey Interior Fit-out & High-Security Transaction Hubs.",
+      "fullDescription": "<p>BNP Interiors delivered complete turnkey civil and high-end interior general contracting for <strong>Deutsche Bank Offices</strong> located at Pan India.</p><p>Scope of work spanned Turnkey Interior Fit-out & High-Security Transaction Hubs, crafted to perfection utilizing state-of-the-art German CNC machinery, in-house ERP tracking, and master artisans.</p>",
+      "imagePath": "assets/images/portfolio/project_99.jpg",
+      "galleryPaths": [
+        "assets/images/portfolio/project_99.jpg"
+      ],
+      "isFeatured": false,
+      "featuredOrder": 72,
+      "status": "Completed"
+    }
+  ]
+}

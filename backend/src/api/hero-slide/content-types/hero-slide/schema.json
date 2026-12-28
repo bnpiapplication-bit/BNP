@@ -1,0 +1,75 @@
+{
+  "kind": "collectionType",
+  "collectionName": "hero_slides",
+  "info": {
+    "singularName": "hero-slide",
+    "pluralName": "hero-slides",
+    "displayName": "Hero Slide",
+    "description": "Homepage hero carousel slides and headlines"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "kicker": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 60,
+      "default": "SHAPING ICONIC DESTINATIONS"
+    },
+    "headline": {
+      "type": "string",
+      "required": true,
+      "minLength": 10,
+      "maxLength": 100
+    },
+    "subheadline": {
+      "type": "text",
+      "minLength": 20,
+      "maxLength": 300
+    },
+    "primaryButtonText": {
+      "type": "string",
+      "default": "Explore Portfolio",
+      "minLength": 2,
+      "maxLength": 35
+    },
+    "primaryButtonLink": {
+      "type": "string",
+      "default": "projects.html",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "secondaryButtonText": {
+      "type": "string",
+      "default": "Our Capabilities",
+      "minLength": 2,
+      "maxLength": 35
+    },
+    "secondaryButtonLink": {
+      "type": "string",
+      "default": "services.html",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "imagePath": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "order": {
+      "type": "integer",
+      "default": 1
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

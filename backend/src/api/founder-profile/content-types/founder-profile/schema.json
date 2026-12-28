@@ -1,0 +1,77 @@
+{
+  "kind": "singleType",
+  "collectionName": "founder_profiles",
+  "info": {
+    "singularName": "founder-profile",
+    "pluralName": "founder-profiles",
+    "displayName": "Founder Profile",
+    "description": "Biography, leadership philosophy, and editorial features of Mr. Punamchand D. Kularia"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fullName": {
+      "type": "string",
+      "required": true,
+      "default": "Punamchand D. Kularia",
+      "minLength": 5,
+      "maxLength": 60
+    },
+    "designation": {
+      "type": "string",
+      "required": true,
+      "default": "Founder & Managing Director",
+      "minLength": 5,
+      "maxLength": 80
+    },
+    "kicker": {
+      "type": "string",
+      "default": "THE VISIONARY OF FORM & FINISH",
+      "minLength": 5,
+      "maxLength": 60
+    },
+    "quote": {
+      "type": "text",
+      "required": true,
+      "default": "Excellence in civil and interior contracting is not merely about meeting specifications; it is about honoring the sanctity of the architect's design and delivering enduring craftsmanship.",
+      "minLength": 20,
+      "maxLength": 350
+    },
+    "biographyExcerpt": {
+      "type": "text",
+      "required": true,
+      "default": "From a carpenter's son in Bikaner, Rajasthan to the Founder of India's most trusted interior contracting powerhouse - Punam Kularia's story is one of craft, grit, and 700+ landmark projects delivered across India with absolute precision.",
+      "minLength": 30,
+      "maxLength": 400
+    },
+    "biographyFull": {
+      "type": "richtext",
+      "required": true
+    },
+    "sohCoverTitle": {
+      "type": "string",
+      "default": "Cover Story: SOH Magazine Brand Edit Issue",
+      "minLength": 5,
+      "maxLength": 100
+    },
+    "sohCoverExcerpt": {
+      "type": "text",
+      "default": "Chronicles the extraordinary rise of Punam Kularia and BNP Interiors from a single retail project to executing 5-star palatial properties for Taj, Oberoi, and Marriott.",
+      "minLength": 20,
+      "maxLength": 350
+    },
+    "imagePath": {
+      "type": "string",
+      "default": "assets/images/soh/punam-kularia-visionary.jpg",
+      "maxLength": 255
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

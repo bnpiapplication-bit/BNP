@@ -1,0 +1,118 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_settings",
+  "info": {
+    "singularName": "site-setting",
+    "pluralName": "site-settings",
+    "displayName": "Site Setting",
+    "description": "Global website configuration, corporate contacts, branding and SEO"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "companyName": {
+      "type": "string",
+      "required": true,
+      "default": "BNP Interiors",
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "tagline": {
+      "type": "string",
+      "default": "Luxury Civil & Interior Contracting",
+      "minLength": 10,
+      "maxLength": 120
+    },
+    "metaTitle": {
+      "type": "string",
+      "default": "BNP Interiors | India's Leading Civil & Interior General Contractor",
+      "minLength": 20,
+      "maxLength": 90
+    },
+    "metaDescription": {
+      "type": "text",
+      "default": "BNP Interiors is India's premier turnkey civil and luxury interior general contracting firm, with over 700+ landmark projects across hospitality, banking, corporate, and heritage sectors.",
+      "minLength": 50,
+      "maxLength": 260
+    },
+    "headOfficeAddress": {
+      "type": "text",
+      "default": "BNP House, Opp. Cine Planet, Sion-Trombay Road, Chembur, Mumbai - 400 071, Maharashtra, India",
+      "minLength": 15,
+      "maxLength": 250
+    },
+    "plantAddress": {
+      "type": "text",
+      "default": "Plot No. C-112, TTC Industrial Area, Pawane, Navi Mumbai - 400 705, Maharashtra, India",
+      "minLength": 15,
+      "maxLength": 250
+    },
+    "craftVillageAddress": {
+      "type": "text",
+      "default": "Craft Village Campus, National Highway 11, Bikaner, Rajasthan, India",
+      "minLength": 10,
+      "maxLength": 250
+    },
+    "primaryPhone": {
+      "type": "string",
+      "default": "+91 22 2521 1100",
+      "minLength": 8,
+      "maxLength": 30
+    },
+    "secondaryPhone": {
+      "type": "string",
+      "default": "+91 22 2521 1101",
+      "minLength": 8,
+      "maxLength": 30
+    },
+    "primaryEmail": {
+      "type": "email",
+      "default": "info@bnpinteriors.com",
+      "required": true
+    },
+    "tendersEmail": {
+      "type": "email",
+      "default": "tenders@bnpinteriors.com"
+    },
+    "careersEmail": {
+      "type": "email",
+      "default": "careers@bnpinteriors.com"
+    },
+    "workingHours": {
+      "type": "string",
+      "default": "Mon - Sat: 9:30 AM - 6:30 PM",
+      "minLength": 5,
+      "maxLength": 80
+    },
+    "socialInstagram": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "socialLinkedIn": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "socialFacebook": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "socialYouTube": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "copyrightText": {
+      "type": "string",
+      "default": "© 2026 BNP Interiors Pvt. Ltd. All Rights Reserved.",
+      "minLength": 10,
+      "maxLength": 150
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

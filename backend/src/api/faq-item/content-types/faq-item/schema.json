@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "faq_items",
+  "info": {
+    "singularName": "faq-item",
+    "pluralName": "faq-items",
+    "displayName": "FAQ Item",
+    "description": "Frequently asked questions regarding contracting, procurement and timelines"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "question": {
+      "type": "string",
+      "required": true,
+      "minLength": 10,
+      "maxLength": 180
+    },
+    "answer": {
+      "type": "text",
+      "required": true,
+      "minLength": 20,
+      "maxLength": 800
+    },
+    "category": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 50,
+      "default": "General Contracting"
+    },
+    "order": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}

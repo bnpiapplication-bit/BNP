@@ -1,0 +1,67 @@
+{
+  "kind": "collectionType",
+  "collectionName": "contact_inquiries",
+  "info": {
+    "singularName": "contact-inquiry",
+    "pluralName": "contact-inquiries",
+    "displayName": "Contact Inquiry",
+    "description": "Client tenders, RFPs, and contact submissions"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "fullname": {
+      "type": "string",
+      "required": true,
+      "minLength": 3,
+      "maxLength": 80
+    },
+    "phone": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 25
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "company": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "subject": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "service": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "estimatedSqFt": {
+      "type": "string",
+      "maxLength": 50
+    },
+    "projectLocation": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "message": {
+      "type": "text",
+      "required": true,
+      "minLength": 10,
+      "maxLength": 2500
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "New",
+        "In Review",
+        "Quoted",
+        "Closed"
+      ],
+      "default": "New"
+    }
+  }
+}

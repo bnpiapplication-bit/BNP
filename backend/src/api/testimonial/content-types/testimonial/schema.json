@@ -1,0 +1,62 @@
+{
+  "kind": "collectionType",
+  "collectionName": "testimonials",
+  "info": {
+    "singularName": "testimonial",
+    "pluralName": "testimonials",
+    "displayName": "Testimonial",
+    "description": "Client endorsements and formal project appreciation letters"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "clientName": {
+      "type": "string",
+      "required": true,
+      "minLength": 3,
+      "maxLength": 80
+    },
+    "designation": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 80
+    },
+    "organization": {
+      "type": "string",
+      "required": true,
+      "minLength": 3,
+      "maxLength": 80
+    },
+    "projectName": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 80
+    },
+    "quote": {
+      "type": "text",
+      "required": true,
+      "minLength": 20,
+      "maxLength": 500
+    },
+    "rating": {
+      "type": "integer",
+      "default": 5
+    },
+    "clientLogoPath": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "clientLogo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "order": {
+      "type": "integer",
+      "default": 1
+    }
+  }
+}
